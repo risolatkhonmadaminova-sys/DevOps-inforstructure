@@ -18,3 +18,4 @@ Create a complete DevOps repository including Terraform, Ansible, Kubernetes, Do
 4. Build Docker image: `docker build -t my-app docker/`
 5. Monitor with Prometheus: `prometheus --config.file=monitoring/prometheus.yml`
 
+conflict line
